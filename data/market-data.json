@@ -1,0 +1,60 @@
+{
+  "articles": [
+    {
+      "id": "2026-12-24-fertilizer-market",
+      "date": "2026-12-24",
+      "category": "Market Analysis",
+      "title": "Fertilizer Procurement: A Specification-First Checklist",
+      "summary": "A practical framework for comparing fertilizer offers by product identity, documents, packaging, shipment terms and destination requirements—without relying on headline price alone.",
+      "content": "content/market/2026-12-24-fertilizer-market.md",
+      "tags": [
+        "Fertilizer",
+        "Procurement",
+        "Specifications",
+        "Export"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": true,
+      "coverImage": "assets/images/procurement-field.webp",
+      "coverWidth": 1440,
+      "coverHeight": 960,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-25-agriculture-outlook",
+      "date": "2026-12-25",
+      "category": "Agriculture",
+      "title": "Agriculture Outlook: Building a Resilient Sourcing Plan",
+      "summary": "Planning considerations for buyers balancing crop calendars, inventory, formulation requirements and supply-chain uncertainty across the next procurement cycle.",
+      "content": "content/market/2026-12-25-agriculture-outlook.md",
+      "tags": [
+        "Agriculture",
+        "Sourcing",
+        "Crop Planning",
+        "Supply Chain"
+      ],
+      "author": "ROCCA",
+      "featured": true,
+      "pinned": false,
+      "coverImage": "assets/images/crop-rows.webp",
+      "coverWidth": 1440,
+      "coverHeight": 954,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    }
+  ]
+}

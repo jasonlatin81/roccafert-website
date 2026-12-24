@@ -1,0 +1,28 @@
+{
+  "categories": [
+    {
+      "id": "market-news",
+      "name": "Market News"
+    },
+    {
+      "id": "market-analysis",
+      "name": "Market Analysis"
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture"
+    },
+    {
+      "id": "fertilizer",
+      "name": "Fertilizer"
+    },
+    {
+      "id": "biotechnology",
+      "name": "Biotechnology"
+    },
+    {
+      "id": "company-updates",
+      "name": "Company Updates"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "products": [
+    {
+      "id": "map-12-61-0",
+      "name": "Monoammonium Phosphate",
+      "chemicalName": "Ammonium dihydrogen phosphate",
+      "abbreviation": "MAP",
+      "category": "phosphate",
+      "categoryLabel": "Phosphate",
+      "grade": "12-61-0",
+      "application": "Water-soluble nitrogen and phosphorus fertilizer for suitable fertigation, foliar or blending programs.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "mkp-0-52-34",
+      "name": "Monopotassium Phosphate",
+      "chemicalName": "Potassium dihydrogen phosphate",
+      "abbreviation": "MKP",
+      "category": "phosphate",
+      "categoryLabel": "Phosphate",
+      "grade": "0-52-34",
+      "application": "Water-soluble phosphorus and potassium source for crop nutrition and compatible fertilizer formulations.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "dkp",
+      "name": "Dipotassium Phosphate",
+      "chemicalName": "Dipotassium hydrogen phosphate",
+      "abbreviation": "DKP",
+      "category": "phosphate",
+      "categoryLabel": "Phosphate",
+      "grade": "Grade and analysis on request",
+      "application": "Water-soluble phosphorus and potassium input; intended use and formulation must be confirmed before purchase.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "app",
+      "name": "Ammonium Polyphosphate",
+      "chemicalName": "Ammonium polyphosphate",
+      "abbreviation": "APP",
+      "category": "phosphate",
+      "categoryLabel": "Phosphate",
+      "grade": "Product form and analysis on request",
+      "application": "Phosphorus and nitrogen input for applicable liquid or dry fertilizer formulations; confirm product form before order.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "dap",
+      "name": "Diammonium Phosphate",
+      "chemicalName": "Diammonium hydrogen phosphate",
+      "abbreviation": "DAP",
+      "category": "phosphate",
+      "categoryLabel": "Phosphate",
+      "grade": "Fertilizer grade; analysis on request",
+      "application": "Nitrogen and phosphorus fertilizer for applicable soil fertility and fertilizer blending programs.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "mcp",
+      "name": "Monocalcium Phosphate",
+      "chemicalName": "Calcium dihydrogen phosphate",
+      "abbreviation": "MCP",
+      "category": "phosphate",
+      "categoryLabel": "Phosphate",
+      "grade": "Grade and analysis on request",
+      "application": "Calcium and phosphorus input; intended sector, grade and specification must be confirmed before purchase.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "nop",
+      "name": "Potassium Nitrate",
+      "chemicalName": "Potassium nitrate",
+      "abbreviation": "NOP",
+      "category": "nitrates",
+      "categoryLabel": "Nitrates",
+      "grade": "Fertilizer or technical grade; analysis on request",
+      "application": "Water-soluble nitrogen and potassium source for suitable crop nutrition and formulation programs.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "calcium-nitrate",
+      "name": "Calcium Nitrate",
+      "chemicalName": "Calcium nitrate",
+      "abbreviation": "CAN / CNG",
+      "category": "nitrates",
+      "categoryLabel": "Nitrates",
+      "grade": "Product form and analysis on request",
+      "application": "Water-soluble calcium and nitrogen source; confirm intended grade, product form and local suitability.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "magnesium-nitrate",
+      "name": "Magnesium Nitrate",
+      "chemicalName": "Magnesium nitrate",
+      "abbreviation": "Mg(NO₃)₂",
+      "category": "nitrates",
+      "categoryLabel": "Nitrates",
+      "grade": "Grade and analysis on request",
+      "application": "Water-soluble magnesium and nitrogen input for suitable crop nutrition programs.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "sop",
+      "name": "Potassium Sulphate",
+      "chemicalName": "Potassium sulphate",
+      "abbreviation": "SOP",
+      "category": "sulphates",
+      "categoryLabel": "Sulphates",
+      "grade": "Fertilizer grade; analysis on request",
+      "application": "Potassium and sulphur source for suitable crop nutrition and fertilizer blending programs.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "ammonium-sulphate",
+      "name": "Ammonium Sulphate",
+      "chemicalName": "Ammonium sulphate",
+      "abbreviation": "AS",
+      "category": "sulphates",
+      "categoryLabel": "Sulphates",
+      "grade": "Fertilizer grade; analysis on request",
+      "application": "Nitrogen and sulphur fertilizer for applicable soil fertility and blending programs.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "zinc-sulphate",
+      "name": "Zinc Sulphate",
+      "chemicalName": "Zinc sulphate",
+      "abbreviation": "ZnSO₄",
+      "category": "sulphates",
+      "categoryLabel": "Sulphates",
+      "grade": "Hydrate form and analysis on request",
+      "application": "Zinc and sulphur input for suitable crop nutrition or formulation use; hydrate form must be specified.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "magnesium-sulphate",
+      "name": "Magnesium Sulphate",
+      "chemicalName": "Magnesium sulphate",
+      "abbreviation": "MgSO₄",
+      "category": "sulphates",
+      "categoryLabel": "Sulphates",
+      "grade": "Hydrate form and analysis on request",
+      "application": "Magnesium and sulphur input for suitable fertilizer programs; hydrate form must be specified.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "npk-20-20-20",
+      "name": "NPK Water-Soluble Fertilizer",
+      "chemicalName": "Nitrogen, phosphorus and potassium compound",
+      "abbreviation": "NPK 20-20-20",
+      "category": "npk",
+      "categoryLabel": "NPK Compound Fertilizers",
+      "grade": "20-20-20",
+      "application": "Balanced nitrogen, phosphorus and potassium fertilizer for compatible crop nutrition programs.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "npk-compound",
+      "name": "NPK Compound Fertilizer",
+      "chemicalName": "Nitrogen, phosphorus and potassium compound",
+      "abbreviation": "NPK",
+      "category": "npk",
+      "categoryLabel": "NPK Compound Fertilizers",
+      "grade": "Formulation selected per requirement",
+      "application": "NPK grades for blending or direct application; confirm formula, nutrient sources and local suitability.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "edta-micronutrients",
+      "name": "EDTA Chelated Micronutrients",
+      "chemicalName": "EDTA-chelated trace elements",
+      "abbreviation": "EDTA",
+      "category": "specialty",
+      "categoryLabel": "Specialty & Agricultural Chemicals",
+      "grade": "Element and chelation specification on request",
+      "application": "Chelated micronutrient options for crop nutrition; specific element and formulation are confirmed per product.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "fe-eddha",
+      "name": "EDDHA Chelated Iron",
+      "chemicalName": "EDDHA-chelated iron",
+      "abbreviation": "Fe-EDDHA",
+      "category": "specialty",
+      "categoryLabel": "Specialty & Agricultural Chemicals",
+      "grade": "Iron content and isomer specification on request",
+      "application": "Chelated iron input for appropriate crop programs, particularly where iron availability is a concern.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "seaweed-extract",
+      "name": "Seaweed Extract",
+      "chemicalName": "Seaweed-derived agricultural input",
+      "abbreviation": "Seaweed",
+      "category": "specialty",
+      "categoryLabel": "Specialty & Agricultural Chemicals",
+      "grade": "Source and analysis on request",
+      "application": "Biostimulant input for professionally designed crop programs; composition and intended use are confirmed by documents.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "amino-acids",
+      "name": "Amino Acid Products",
+      "chemicalName": "Amino-acid-based agricultural input",
+      "abbreviation": "Amino Acids",
+      "category": "specialty",
+      "categoryLabel": "Specialty & Agricultural Chemicals",
+      "grade": "Source and analysis on request",
+      "application": "Amino-acid-based input for suitable crop programs; raw material, analysis and application require product-specific review.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "humic-fulvic-acids",
+      "name": "Humic & Fulvic Acid Products",
+      "chemicalName": "Humic and fulvic acid derivatives",
+      "abbreviation": "HA / FA",
+      "category": "specialty",
+      "categoryLabel": "Specialty & Agricultural Chemicals",
+      "grade": "Source, form and analysis on request",
+      "application": "Humic-substance inputs for suitable soil or fertilizer programs; product form and intended use must be confirmed.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "shmp",
+      "name": "Sodium Hexametaphosphate",
+      "chemicalName": "Sodium hexametaphosphate",
+      "abbreviation": "SHMP",
+      "category": "specialty",
+      "categoryLabel": "Specialty & Agricultural Chemicals",
+      "grade": "Industrial or technical grade; analysis on request",
+      "application": "Specialty phosphate for applicable industrial and formulation uses; intended sector and specification must be confirmed.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    },
+    {
+      "id": "pgr",
+      "name": "Plant Growth Regulators",
+      "chemicalName": "Product-specific active ingredients",
+      "abbreviation": "PGR",
+      "category": "specialty",
+      "categoryLabel": "Specialty & Agricultural Chemicals",
+      "grade": "Active ingredient and formulation on request",
+      "application": "Product-specific agricultural use only after confirming active ingredient, registration, label and local requirements.",
+      "packaging": "Export packaging format, net weight, labels and palletization are confirmed per product and order.",
+      "documents": [
+        "TDS",
+        "SDS",
+        "COA"
+      ]
+    }
+  ]
+}
