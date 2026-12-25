@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videos | ROCCA</title>
+  <meta name="description" content="ROCCA videos covering market information, products, supply coordination and agricultural chemistry.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/video.css">
+</head>
+<body class="rb-site">
+  <header class="rb-header">
+    <div class="rb-container rb-nav">
+      <a class="rb-brand" href="index.html" aria-label="ROCCA home"><img src="assets/images/rocca-logo.png" alt="ROCCA"><span class="rb-brand__text"><strong>ROCCA</strong><small>Chengdu Rocca Co., Ltd.</small></span></a>
+      <nav class="rb-nav__menu" aria-label="Primary navigation">
+        <ul class="rb-nav__links">
+          <li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="solutions.html">Solutions</a></li><li><a href="quality.html">Quality</a></li><li><a href="market.html">Market Information</a></li><li><a href="videos.html" aria-current="page">Videos</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li class="rb-nav__cta"><a class="rb-button rb-button--small" href="contact.html">Get a quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="rb-main" id="main-content">
+    <section class="video-hero"><div class="rb-container"><p class="rb-eyebrow">ROCCA / VIDEO CENTER</p><h1>Market information,<br><em>made visual.</em></h1><p class="video-lead">Watch market briefings, product explainers and supply coordination updates from ROCCA.</p></div></section>
+    <section class="rb-section"><div class="rb-container"><div class="video-section-head"><div><p class="rb-kicker">Latest videos</p><h2>Insights for international buyers.</h2></div><p class="video-note">Video entries are maintained in <code>data/video-data.json</code>.</p></div><div id="video-grid" class="video-grid" aria-live="polite"></div></div></section>
+  </main>
+  <footer class="rb-footer"><div class="rb-container"><p>© ROCCA. Fertilizers and agricultural chemicals for international procurement.</p></div></footer>
+  <script>
+    fetch('data/video-data.json').then(function(r){return r.json();}).then(function(items){var grid=document.getElementById('video-grid');if(!items.length){grid.innerHTML='<div class="video-empty"><h3>Videos are coming soon.</h3><p>Add a video entry to <code>data/video-data.json</code> and redeploy the GitHub branch.</p></div>';return;}grid.innerHTML=items.map(function(v){return '<article class="video-card"><a class="video-card__media" href="video-detail.html?slug='+encodeURIComponent(v.slug)+'"><img src="'+v.thumbnail+'" alt="'+v.title+'"><span class="video-card__play">▶</span></a><div class="video-card__body"><p class="rb-kicker">'+v.category+' · '+v.date+'</p><h3><a href="video-detail.html?slug='+encodeURIComponent(v.slug)+'">'+v.title+'</a></h3><p>'+v.summary+'</p></div></article>';}).join('');}).catch(function(){document.getElementById('video-grid').innerHTML='<div class="video-empty"><h3>Video library unavailable.</h3><p>Please try again later.</p></div>';});
+  </script>
+</body>
+</html>
