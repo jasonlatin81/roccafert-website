@@ -1,0 +1,6 @@
+Options -Indexes
+DirectoryIndex index.html
+
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.roccafert\.com$ [NC]
+RewriteRule ^ https://roccafert.com%{REQUEST_URI} [R=301,L]

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ROCCA Market Information</title>
+    <link>https://roccafert.com/market.html</link>
+    <atom:link href="https://roccafert.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Practical notes on fertilizer specifications, procurement planning, agriculture and supply coordination from ROCCA.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Controlled-Release Fertilizer: Release Rate Is Not the Goal</title>
+      <link>https://roccafert.com/market/2026-12-29-controlled-release-release-timing.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-controlled-release-release-timing.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Why slow release is not the objective: how to read the release profile of a controlled-release fertilizer and check it against the crop demand curve.</description>
+      <category>Fertilizer</category>
+    </item>
+    <item>
+      <title>Deficiency Symptom or Environmental Stress? Telling Them Apart</title>
+      <link>https://roccafert.com/market/2026-12-29-deficiency-or-stress.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-deficiency-or-stress.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A working order for separating a genuine nutrient deficiency from pH, salinity, root and temperature stress before more fertilizer is added.</description>
+      <category>Agriculture</category>
+    </item>
+    <item>
+      <title>Where Fertilizer Goes: The Six Steps Between Application and Uptake</title>
+      <link>https://roccafert.com/market/2026-12-29-fertilizer-loss-pathway.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-fertilizer-loss-pathway.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How fertilizer moves from the bag to the root, the six steps where nutrients are held or lost, and what buyers can verify before ordering.</description>
+      <category>Market Analysis</category>
+    </item>
+    <item>
+      <title>Foliar Fertilizer: What It Can and Cannot Supply</title>
+      <link>https://roccafert.com/market/2026-12-29-foliar-fertilizer-limits.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-foliar-fertilizer-limits.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Where foliar application fits as a correction rather than a main nutrient supply, which elements suit a spray pass, and when not to spray.</description>
+      <category>Fertilizer</category>
+    </item>
+    <item>
+      <title>Fruit Firmness and Shelf Life: Why Late Calcium Often Underperforms</title>
+      <link>https://roccafert.com/market/2026-12-29-fruit-firmness-and-calcium-timing.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-fruit-firmness-and-calcium-timing.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Fruit firmness is largely set during early cell division, so late calcium applications underperform; what this means for importers and transit quality.</description>
+      <category>Market Analysis</category>
+    </item>
+    <item>
+      <title>Why Fertilizer Stops Working in Some Greenhouses</title>
+      <link>https://roccafert.com/market/2026-12-29-greenhouse-stagnation.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-greenhouse-stagnation.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A diagnostic order for greenhouses where fertilizer use rises but crop performance stalls: check the root zone, salinity load and irrigation rhythm first.</description>
+      <category>Agriculture</category>
+    </item>
+    <item>
+      <title>Managed Soil Acidification: Building a Stable Acidity Approach</title>
+      <link>https://roccafert.com/market/2026-12-29-managed-soil-acidification.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-managed-soil-acidification.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Why soil pH on calcareous ground moves through a staged fertigation structure rather than one acid application, and what it means for input selection.</description>
+      <category>Market Analysis</category>
+    </item>
+    <item>
+      <title>Did the Fertilizer Work? Measuring Value Instead of Appearance</title>
+      <link>https://roccafert.com/market/2026-12-29-measuring-fertilizer-value.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-measuring-fertilizer-value.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A framework for judging whether applied nutrients were taken up by the crop: four accounts, four checkpoints, and answerable questions for a supplier.</description>
+      <category>Market Analysis</category>
+    </item>
+    <item>
+      <title>Phosphorus: What It Does in the Plant and What Happens in the Soil</title>
+      <link>https://roccafert.com/market/2026-12-29-phosphorus-plant-and-soil.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-phosphorus-plant-and-soil.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What phosphorus does in the crop, how iron, aluminium and calcium fix it in soil, and why placement, timing and water quality decide the result.</description>
+      <category>Fertilizer</category>
+    </item>
+    <item>
+      <title>Simple Field Trial Methods for Fertilizer Evaluation</title>
+      <link>https://roccafert.com/market/2026-12-29-simple-field-trial-methods.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-29-simple-field-trial-methods.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A practical framework for designing, running and reading on-farm fertilizer comparison trials, and how to report the result without overstating it.</description>
+      <category>Agriculture</category>
+    </item>
+    <item>
+      <title>Agriculture Outlook: Building a Resilient Sourcing Plan</title>
+      <link>https://roccafert.com/market/2026-12-25-agriculture-outlook.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-25-agriculture-outlook.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Planning considerations for buyers balancing crop calendars, inventory, formulation requirements and supply-chain uncertainty across the next procurement cycle.</description>
+      <category>Agriculture</category>
+    </item>
+    <item>
+      <title>Fertilizer Procurement: A Specification-First Checklist</title>
+      <link>https://roccafert.com/market/2026-12-24-fertilizer-market.html</link>
+      <guid isPermaLink="true">https://roccafert.com/market/2026-12-24-fertilizer-market.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A practical framework for comparing fertilizer offers by product identity, documents, packaging, shipment terms and destination requirements—without relying on headline price alone.</description>
+      <category>Market Analysis</category>
+    </item>
+  </channel>
+</rss>

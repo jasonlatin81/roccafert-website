@@ -7,7 +7,11 @@
   const detailArticle = document.querySelector("#market-article");
   const byId = (id) => document.getElementById(id);
   const setVisible = (element, visible) => { if (element) element.hidden = !visible; };
-  const articleUrl = (article) => `market-detail.html?id=${encodeURIComponent(article.id)}`;
+  const articleUrl = (article) => (
+    /^[A-Za-z0-9][A-Za-z0-9._-]{0,119}$/.test(article.id)
+      ? `market/${article.id}.html`
+      : "market-detail.html?id=" + encodeURIComponent(article.id)
+  );
   const sortedArticles = (articles) => [...articles].sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 
   const fetchResource = async (url, type) => {
@@ -392,7 +396,7 @@
 
   const updateArticleMeta = (article) => {
     const title = `${article.title} | ROCCA Market Information`;
-    const canonical = `${BASE_URL}market-detail.html?id=${encodeURIComponent(article.id)}`;
+    const canonical = /^[A-Za-z0-9][A-Za-z0-9._-]{0,119}$/.test(article.id) ? `${BASE_URL}market/${article.id}.html` : `${BASE_URL}market-detail.html?id=${encodeURIComponent(article.id)}`;
     const image = new URL(article.coverImage, BASE_URL).href;
     document.title = title;
     setMeta("meta", "name", "description", article.summary);

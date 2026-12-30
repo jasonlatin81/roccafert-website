@@ -1,0 +1,36 @@
+# ROCCA (Chengdu Rocca Co., Ltd.)
+
+> Fertilizer and agricultural chemical supplier supporting international procurement, with clear product, packaging, document and export coordination. Site: https://roccafert.com/
+
+## Core sections
+
+- [Home](https://roccafert.com/)
+- [Products](https://roccafert.com/products.html)
+- [Solutions](https://roccafert.com/solutions.html)
+- [Quality](https://roccafert.com/quality.html)
+- [Market Information](https://roccafert.com/market.html)
+- [About](https://roccafert.com/about.html)
+- [Contact](https://roccafert.com/contact.html)
+
+## Product categories
+
+- [Phosphate](https://roccafert.com/products.html?category=phosphate)
+- [Nitrates](https://roccafert.com/products.html?category=nitrates)
+- [Sulphates](https://roccafert.com/products.html?category=sulphates)
+- [NPK compound fertilizers](https://roccafert.com/products.html?category=npk)
+- [Specialty products](https://roccafert.com/products.html?category=specialty)
+
+## Market Information articles
+
+- [Controlled-Release Fertilizer: Release Rate Is Not the Goal](https://roccafert.com/market/2026-12-29-controlled-release-release-timing.html): Why slow release is not the objective: how to read the release profile of a controlled-release fertilizer and check it against the crop demand curve.
+- [Deficiency Symptom or Environmental Stress? Telling Them Apart](https://roccafert.com/market/2026-12-29-deficiency-or-stress.html): A working order for separating a genuine nutrient deficiency from pH, salinity, root and temperature stress before more fertilizer is added.
+- [Where Fertilizer Goes: The Six Steps Between Application and Uptake](https://roccafert.com/market/2026-12-29-fertilizer-loss-pathway.html): How fertilizer moves from the bag to the root, the six steps where nutrients are held or lost, and what buyers can verify before ordering.
+- [Foliar Fertilizer: What It Can and Cannot Supply](https://roccafert.com/market/2026-12-29-foliar-fertilizer-limits.html): Where foliar application fits as a correction rather than a main nutrient supply, which elements suit a spray pass, and when not to spray.
+- [Fruit Firmness and Shelf Life: Why Late Calcium Often Underperforms](https://roccafert.com/market/2026-12-29-fruit-firmness-and-calcium-timing.html): Fruit firmness is largely set during early cell division, so late calcium applications underperform; what this means for importers and transit quality.
+- [Why Fertilizer Stops Working in Some Greenhouses](https://roccafert.com/market/2026-12-29-greenhouse-stagnation.html): A diagnostic order for greenhouses where fertilizer use rises but crop performance stalls: check the root zone, salinity load and irrigation rhythm first.
+- [Managed Soil Acidification: Building a Stable Acidity Approach](https://roccafert.com/market/2026-12-29-managed-soil-acidification.html): Why soil pH on calcareous ground moves through a staged fertigation structure rather than one acid application, and what it means for input selection.
+- [Did the Fertilizer Work? Measuring Value Instead of Appearance](https://roccafert.com/market/2026-12-29-measuring-fertilizer-value.html): A framework for judging whether applied nutrients were taken up by the crop: four accounts, four checkpoints, and answerable questions for a supplier.
+- [Phosphorus: What It Does in the Plant and What Happens in the Soil](https://roccafert.com/market/2026-12-29-phosphorus-plant-and-soil.html): What phosphorus does in the crop, how iron, aluminium and calcium fix it in soil, and why placement, timing and water quality decide the result.
+- [Simple Field Trial Methods for Fertilizer Evaluation](https://roccafert.com/market/2026-12-29-simple-field-trial-methods.html): A practical framework for designing, running and reading on-farm fertilizer comparison trials, and how to report the result without overstating it.
+- [Agriculture Outlook: Building a Resilient Sourcing Plan](https://roccafert.com/market/2026-12-25-agriculture-outlook.html): Planning considerations for buyers balancing crop calendars, inventory, formulation requirements and supply-chain uncertainty across the next procurement cycle.
+- [Fertilizer Procurement: A Specification-First Checklist](https://roccafert.com/market/2026-12-24-fertilizer-market.html): A practical framework for comparing fertilizer offers by product identity, documents, packaging, shipment terms and destination requirements—without relying on headline price alone.
