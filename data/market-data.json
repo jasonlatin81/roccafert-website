@@ -55,6 +55,286 @@
         "fr": null,
         "ar": null
       }
+    },
+    {
+      "id": "2026-12-29-controlled-release-release-timing",
+      "date": "2026-12-29",
+      "category": "Fertilizer",
+      "title": "Controlled-Release Fertilizer: Release Rate Is Not the Goal",
+      "summary": "Why slow release is not the objective: how to read the release profile of a controlled-release fertilizer and check it against the crop demand curve.",
+      "content": "content/market/2026-12-29-controlled-release-release-timing.md",
+      "tags": [
+        "Controlled-Release",
+        "Fertilizer",
+        "Crop Stages",
+        "Procurement"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/crop-rows.webp",
+      "coverWidth": 1440,
+      "coverHeight": 954,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-deficiency-or-stress",
+      "date": "2026-12-29",
+      "category": "Agriculture",
+      "title": "Deficiency Symptom or Environmental Stress? Telling Them Apart",
+      "summary": "A working order for separating a genuine nutrient deficiency from pH, salinity, root and temperature stress before more fertilizer is added.",
+      "content": "content/market/2026-12-29-deficiency-or-stress.md",
+      "tags": [
+        "Diagnosis",
+        "Crop Nutrition",
+        "Stress Management",
+        "Fertilizer"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/crop-rows.webp",
+      "coverWidth": 1440,
+      "coverHeight": 954,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-fertilizer-loss-pathway",
+      "date": "2026-12-29",
+      "category": "Market Analysis",
+      "title": "Where Fertilizer Goes: The Six Steps Between Application and Uptake",
+      "summary": "How fertilizer moves from the bag to the root, the six steps where nutrients are held or lost, and what buyers can verify before ordering.",
+      "content": "content/market/2026-12-29-fertilizer-loss-pathway.md",
+      "tags": [
+        "Fertilizer",
+        "Nutrient Management",
+        "Efficiency",
+        "Soil Science"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/procurement-field.webp",
+      "coverWidth": 1440,
+      "coverHeight": 960,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-foliar-fertilizer-limits",
+      "date": "2026-12-29",
+      "category": "Fertilizer",
+      "title": "Foliar Fertilizer: What It Can and Cannot Supply",
+      "summary": "Where foliar application fits as a correction rather than a main nutrient supply, which elements suit a spray pass, and when not to spray.",
+      "content": "content/market/2026-12-29-foliar-fertilizer-limits.md",
+      "tags": [
+        "Foliar Fertilizer",
+        "Fertilizer",
+        "Application",
+        "Crop Nutrition"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/procurement-field.webp",
+      "coverWidth": 1440,
+      "coverHeight": 960,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-fruit-firmness-and-calcium-timing",
+      "date": "2026-12-29",
+      "category": "Market Analysis",
+      "title": "Fruit Firmness and Shelf Life: Why Late Calcium Often Underperforms",
+      "summary": "Fruit firmness is largely set during early cell division, so late calcium applications underperform; what this means for importers and transit quality.",
+      "content": "content/market/2026-12-29-fruit-firmness-and-calcium-timing.md",
+      "tags": [
+        "Calcium",
+        "Fruit Quality",
+        "Postharvest",
+        "Crop Nutrition"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/procurement-field.webp",
+      "coverWidth": 1440,
+      "coverHeight": 960,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-greenhouse-stagnation",
+      "date": "2026-12-29",
+      "category": "Agriculture",
+      "title": "Why Fertilizer Stops Working in Some Greenhouses",
+      "summary": "A diagnostic order for greenhouses where fertilizer use rises but crop performance stalls: check the root zone, salinity load and irrigation rhythm first.",
+      "content": "content/market/2026-12-29-greenhouse-stagnation.md",
+      "tags": [
+        "Greenhouse",
+        "Root Zone",
+        "Salinity",
+        "Water Management"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/crop-rows.webp",
+      "coverWidth": 1440,
+      "coverHeight": 954,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-managed-soil-acidification",
+      "date": "2026-12-29",
+      "category": "Market Analysis",
+      "title": "Managed Soil Acidification: Building a Stable Acidity Approach",
+      "summary": "Why soil pH on calcareous ground moves through a staged fertigation structure rather than one acid application, and what it means for input selection.",
+      "content": "content/market/2026-12-29-managed-soil-acidification.md",
+      "tags": [
+        "Soil pH",
+        "Acidification",
+        "Water Management",
+        "Fertilizer"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/crop-rows.webp",
+      "coverWidth": 1440,
+      "coverHeight": 954,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-measuring-fertilizer-value",
+      "date": "2026-12-29",
+      "category": "Market Analysis",
+      "title": "Did the Fertilizer Work? Measuring Value Instead of Appearance",
+      "summary": "A framework for judging whether applied nutrients were taken up by the crop: four accounts, four checkpoints, and answerable questions for a supplier.",
+      "content": "content/market/2026-12-29-measuring-fertilizer-value.md",
+      "tags": [
+        "Fertilizer",
+        "Nutrient Management",
+        "Procurement",
+        "Efficiency"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/crop-rows.webp",
+      "coverWidth": 1440,
+      "coverHeight": 954,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-phosphorus-plant-and-soil",
+      "date": "2026-12-29",
+      "category": "Fertilizer",
+      "title": "Phosphorus: What It Does in the Plant and What Happens in the Soil",
+      "summary": "What phosphorus does in the crop, how iron, aluminium and calcium fix it in soil, and why placement, timing and water quality decide the result.",
+      "content": "content/market/2026-12-29-phosphorus-plant-and-soil.md",
+      "tags": [
+        "Phosphate",
+        "Phosphorus",
+        "Soil Fixation",
+        "Crop Nutrition"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/crop-rows.webp",
+      "coverWidth": 1440,
+      "coverHeight": 954,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
+    },
+    {
+      "id": "2026-12-29-simple-field-trial-methods",
+      "date": "2026-12-29",
+      "category": "Agriculture",
+      "title": "Simple Field Trial Methods for Fertilizer Evaluation",
+      "summary": "A practical framework for designing, running and reading on-farm fertilizer comparison trials, and how to report the result without overstating it.",
+      "content": "content/market/2026-12-29-simple-field-trial-methods.md",
+      "tags": [
+        "Field Trials",
+        "Fertilizer",
+        "Procurement",
+        "Method"
+      ],
+      "author": "ROCCA",
+      "featured": false,
+      "pinned": false,
+      "coverImage": "assets/images/procurement-field.webp",
+      "coverWidth": 1440,
+      "coverHeight": 960,
+      "language": "en",
+      "translations": {
+        "zh": null,
+        "pt": null,
+        "es": null,
+        "fr": null,
+        "ar": null
+      }
     }
   ]
 }
